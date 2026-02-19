@@ -1,0 +1,14 @@
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\bin\Debug\net10.0\MobileBankApp.exe
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\bin\Debug\net10.0\MobileBankApp.deps.json
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\bin\Debug\net10.0\MobileBankApp.runtimeconfig.json
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\bin\Debug\net10.0\MobileBankApp.dll
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\bin\Debug\net10.0\MobileBankApp.pdb
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\obj\Debug\net10.0\MobileBankApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\obj\Debug\net10.0\MobileBankApp.AssemblyInfoInputs.cache
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\obj\Debug\net10.0\MobileBankApp.AssemblyInfo.cs
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\obj\Debug\net10.0\MobileBankApp.csproj.CoreCompileInputs.cache
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\obj\Debug\net10.0\MobileBankApp.dll
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\obj\Debug\net10.0\refint\MobileBankApp.dll
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\obj\Debug\net10.0\MobileBankApp.pdb
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\obj\Debug\net10.0\MobileBankApp.genruntimeconfig.cache
+C:\Users\MulondoKwathiso(Luba\source\repos\MobileBankApp\MobileBankApp\obj\Debug\net10.0\ref\MobileBankApp.dll
